@@ -1,12 +1,285 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>emprendimiento</title>
+    <title>AgroCrianza | Artículos para Crianza de Pollos Domésticos</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">Agro<span>Crianza</span></a>
+            <nav class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#productos">Catálogo</a>
+                <a href="#oferta-pack">Súper Pack</a>
+                <a href="#beneficios">Ventajas</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="badge">Equipamiento Avícola de Alto Rendimiento</span>
+            <h1>Cría pollos más sanos, fuertes y rentables desde el primer día</h1>
+            <p>Comederos, bebederos, criadoras e insumos profesionales diseñados para cero desperdicio y máximo crecimiento en tu corral o granja.</p>
+            <div class="hero-buttons">
+                <a href="#productos" class="btn btn-primary">Explorar Catálogo</a>
+                <a href="#oferta-pack" class="btn btn-outline">Ver Oferta Pack (S/ 220)</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="productos" class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Pasa el cursor sobre cada producto</span>
+                <h2>Catálogo de Equipamiento Avícola</h2>
+                <p>Gira cada tarjeta para descubrir su precio especial y pedirlo al instante por WhatsApp.</p>
+            </div>
+
+            <div class="product-grid">
+                
+                <!-- Producto 1: Comedero -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="product-badge">Más Vendido</div>
+                            <div class="card-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=600&q=80" alt="Comedero Tolva Automático para pollos">
+                            </div>
+                            <div class="card-front-body">
+                                <h3>Comedero Tolva Automático</h3>
+                                <p>Regulación exacta de caída de alimento para evitar mermas y mantener el corral limpio.</p>
+                                <span class="flip-hint">↻ Ver precio y detalles</span>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Comedero Tolva</h3>
+                            <div class="price-box">
+                                <span class="currency">S/</span>
+                                <span class="amount">20</span>
+                                <span class="unit">.00</span>
+                            </div>
+                            <ul class="specs-back">
+                                <li>Capacidad regulable de 4 kg a 12 kg</li>
+                                <li>Plástico virgen de alta resistencia UV</li>
+                                <li>Apto para pollitos y aves adultas</li>
+                                <li>Ahorra hasta 25% de alimento</li>
+                            </ul>
+                            <a href="https://wa.me/51927708569?text=Hola,%20quiero%20comprar%20el%20Comedero%20Tolva%20Automático%20de%20S/%2020." target="_blank" rel="noopener noreferrer" class="btn btn-card-back">Consultar Precio y Pedir</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 2: Bebedero -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="card-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=600&q=80" alt="Bebedero Automático para aves">
+                            </div>
+                            <div class="card-front-body">
+                                <h3>Bebedero de Campana</h3>
+                                <p>Suministro continuo de agua limpia y fresca sin mojar la cama ni generar humedad.</p>
+                                <span class="flip-hint">↻ Ver precio y detalles</span>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Bebedero de Campana</h3>
+                            <div class="price-box">
+                                <span class="currency">S/</span>
+                                <span class="amount">30</span>
+                                <span class="unit">.00</span>
+                            </div>
+                            <ul class="specs-back">
+                                <li>Válvula de cierre hermético antiderrame</li>
+                                <li>Flujo constante de agua fresca</li>
+                                <li>Fácil desmontaje y desinfección</li>
+                                <li>Previene enfermedades respiratorias</li>
+                            </ul>
+                            <a href="https://wa.me/51927708569?text=Hola,%20quiero%20comprar%20el%20Bebedero%20de%20Campana%20de%20S/%2030." target="_blank" rel="noopener noreferrer" class="btn btn-card-back">Consultar Precio y Pedir</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 3: Campana Criadora -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="product-badge badge-fire">Esencial</div>
+                            <div class="card-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&w=600&q=80" alt="Campana Criadora Infrarroja para pollitos">
+                            </div>
+                            <div class="card-front-body">
+                                <h3>Campana Criadora Infrarroja</h3>
+                                <p>Calor uniforme vital para las primeras semanas de vida. Reduce mortalidad por frío.</p>
+                                <span class="flip-hint">↻ Ver precio y detalles</span>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Campana Criadora</h3>
+                            <div class="price-box">
+                                <span class="currency">S/</span>
+                                <span class="amount">90</span>
+                                <span class="unit">.00</span>
+                            </div>
+                            <ul class="specs-back">
+                                <li>Pantalla reflectora de aluminio grueso</li>
+                                <li>Incluye cadena metálica de suspensión</li>
+                                <li>Soquete cerámico de alta temperatura</li>
+                                <li>Mejora la conversión alimenticia inicial</li>
+                            </ul>
+                            <a href="https://wa.me/51927708569?text=Hola,%20quiero%20comprar%20la%20Campana%20Criadora%20Infrarroja%20de%20S/%2090." target="_blank" rel="noopener noreferrer" class="btn btn-card-back">Consultar Precio y Pedir</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 4: Nidal Ponedero -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="card-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1569288052389-dac9b01c9c05?auto=format&fit=crop&w=600&q=80" alt="Nidal Ponedero y recolección de huevos">
+                            </div>
+                            <div class="card-front-body">
+                                <h3>Nidal Ponedero Individual</h3>
+                                <p>Ambiente cómodo y oscuro que estimula la postura y mantiene los huevos intactos.</p>
+                                <span class="flip-hint">↻ Ver precio y detalles</span>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Nidal Ponedero</h3>
+                            <div class="price-box">
+                                <span class="currency">S/</span>
+                                <span class="amount">100</span>
+                                <span class="unit">.00</span>
+                            </div>
+                            <ul class="specs-back">
+                                <li>Bandeja recolectora inclinada extraíble</li>
+                                <li>Evita que las aves piquen los huevos</li>
+                                <li>Estructura metálica anticorrosiva</li>
+                                <li>Huevos 100% limpios listos para venta</li>
+                            </ul>
+                            <a href="https://wa.me/51927708569?text=Hola,%20quiero%20comprar%20el%20Nidal%20Ponedero%20de%20S/%20100." target="_blank" rel="noopener noreferrer" class="btn btn-card-back">Consultar Precio y Pedir</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Oferta Súper Pack -->
+    <section id="oferta-pack" class="pack-section">
+        <div class="container">
+            <div class="pack-banner">
+                <div class="pack-visual">
+                    <img src="https://images.unsplash.com/photo-1612170153139-6f881ff067e0?auto=format&fit=crop&w=800&q=80" alt="Pollos saludables en granja equipada">
+                    <div class="discount-ribbon">AHORRA S/ 20</div>
+                </div>
+                <div class="pack-details">
+                    <span class="pack-tag">🔥 OFERTA LIMITADA DE LANZAMIENTO</span>
+                    <h2>Súper Pack Emprendedor Completo</h2>
+                    <p>Llévate los 4 equipos esenciales para iniciar o renovar tu corral con máximo ahorro y resultados inmediatos:</p>
+                    <ul class="pack-items">
+                        <li><strong>1x Comedero Tolva Automático</strong> <span>(Valor: S/ 20)</span></li>
+                        <li><strong>1x Bebedero de Campana</strong> <span>(Valor: S/ 30)</span></li>
+                        <li><strong>1x Campana Criadora Infrarroja</strong> <span>(Valor: S/ 90)</span></li>
+                        <li><strong>1x Nidal Ponedero Individual</strong> <span>(Valor: S/ 100)</span></li>
+                    </ul>
+                    <div class="pack-pricing">
+                        <div class="old-price">Antes: <span>S/ 240.00</span></div>
+                        <div class="new-price">Hoy: <strong>S/ 220.00</strong></div>
+                    </div>
+                    <a href="https://wa.me/51927708569?text=Hola,%20quiero%20aprovechar%20la%20oferta%20del%20SÚPER%20PACK%20COMPLETO%20a%20S/%20220." target="_blank" rel="noopener noreferrer" class="btn btn-pack">
+                        ¡Lo Quiero! Pedir Pack a S/ 220
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Ventajas Visuales -->
+    <section id="beneficios" class="benefits-section">
+        <div class="container">
+            <div class="section-header light-header">
+                <span class="section-tag">Resultados comprobados en corral</span>
+                <h2>¿Por qué equipar tu crianza con nosotros?</h2>
+                <p>Invierte una sola vez en materiales diseñados para multiplicar tus ganancias y proteger tus aves.</p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-img">
+                        <img src="https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=600&q=80" alt="Pollos alimentándose sin desperdicio">
+                        <span class="benefit-stat">+25% Ahorro</span>
+                    </div>
+                    <div class="benefit-body">
+                        <h3>Cero Desperdicio de Alimento</h3>
+                        <p>El alimento es el 70% de tu costo. Nuestros comederos evitan que las aves escarben y boten el concentrado al suelo.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-img">
+                        <img src="https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&w=600&q=80" alt="Pollitos sanos bajo calor controlado">
+                        <span class="benefit-stat">99% Supervivencia</span>
+                    </div>
+                    <div class="benefit-body">
+                        <h3>Crecimiento Rápido y Sano</h3>
+                        <p>Temperatura estable y agua siempre limpia significan aves con mejor peso, plumaje brillante y cero estrés térmico.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-img">
+                        <img src="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=600&q=80" alt="Huevos frescos limpios recolectados">
+                        <span class="benefit-stat">100% Limpieza</span>
+                    </div>
+                    <div class="benefit-body">
+                        <h3>Cosecha Limpia y Lista</h3>
+                        <p>Huevos libres de suciedad y roturas gracias al sistema inclinado de recolección, listos para vender al mejor precio.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="cta-section">
+        <div class="container cta-box">
+            <h2>¿Listo para llevar tu crianza al siguiente nivel?</h2>
+            <p>Escríbenos directamente por WhatsApp para coordinar tu pedido o armar un combo a la medida de tu corral.</p>
+            <a href="https://wa.me/51927708569?text=Hola,%20quisiera%20hacer%20un%20pedido%20de%20artículos%20avícolas." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-large">
+                Pedir por WhatsApp (+51 927 708 569)
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="motivational-quote">
+                <p>"Todo gran proyecto empieza con el cuidado de los pequeños detalles; la constancia diaria es lo que convierte un esfuerzo en cosecha."</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AgroCrianza - Artículos para Crianza de Pollos Domésticos. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/51927708569?text=Hola,%20vengo%20de%20tu%20página%20web%20y%20quiero%20más%20información." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <svg viewBox="0 0 32 32" class="whatsapp-icon">
+            <path d="M16 2a13 13 0 0 0-11.2 19.6L3 29l7.6-1.8A13 13 0 1 0 16 2zm0 23.8a10.8 10.8 0 0 1-5.5-1.5l-.4-.2-4.5 1.1 1.2-4.4-.3-.4a10.8 10.8 0 1 1 9.5 5.4zm5.9-8.1c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.1 1.2-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-2.6-1.6 9.8 9.8 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/>
+        </svg>
+        <span class="whatsapp-tooltip">¡Cotiza aquí!</span>
+    </a>
+
 </body>
 </html>
